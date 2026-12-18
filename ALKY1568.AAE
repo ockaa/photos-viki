@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>adjustmentBaseVersion</key>
+	<integer>0</integer>
+	<key>adjustmentData</key>
+	<data>
+	YnBsaXN0MDDTAQIDBAUUXxAUUm90YXRpb24gRGVncmVlcyBDQ1dfEBtBdXRvIERldGVj
+	dGVkIENvcm5lciBQb2ludHNfEB1NYW51YWxseSBFZGl0ZWQgQ29ybmVyIFBvaW50cxAA
+	pAYLDhHSBwgJClFYUVkjv+MVPeAAAAAjv+Yel+AAAADSBwgMDSO/4nrqoAAAACM/5CdM
+	wAAAANIHCA8QIz/e0YEAAAAAIz/hziyAAAAA0gcIEhMjP9x7JwAAAAAjv+cWyoAAAACk
+	FRcYGdIHCBYWIwAAAAAAAAAA0gcIFhbSBwgWFtIHCBYWCA8mRGRma3BydH2Gi5Sdoqu0
+	ucLL0NXe4+gAAAAAAAABAQAAAAAAAAAaAAAAAAAAAAAAAAAAAAAA7Q==
+	</data>
+	<key>adjustmentEditorBundleID</key>
+	<string>com.google.photosscanner</string>
+	<key>adjustmentFormatIdentifier</key>
+	<string>com.google.photosscanner.adjustments</string>
+	<key>adjustmentFormatVersion</key>
+	<string>1</string>
+	<key>adjustmentRenderTypes</key>
+	<integer>16384</integer>
+	<key>adjustmentTimestamp</key>
+	<date>2026-12-16T15:32:39Z</date>
+</dict>
+</plist>
